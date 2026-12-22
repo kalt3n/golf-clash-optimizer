@@ -1,0 +1,41 @@
+name: Build and release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release
+jobs:
+  release:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    defaults:
+      run: { shell: bash, working-directory: windows-app }
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: version
+        name: Is this version released already?
+        run: |
+          v=$(node -p "require('./package.json').version")
+          echo "tag=v$v" >> "$GITHUB_OUTPUT"
+          if gh release view "v$v" >/dev/null 2>&1; then echo "new=false" >> "$GITHUB_OUTPUT"; else echo "new=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v6
+        if: steps.version.outputs.new == 'true'
+        with: { node-version: 22 }
+      - name: Build the .exe
+        if: steps.version.outputs.new == 'true'
+        run: npm ci --legacy-peer-deps --no-fund && node unpack.mjs && npx electron-builder --win portable --x64 --publish never
+      - name: Start the .exe and check that its screens load
+        if: steps.version.outputs.new == 'true'
+        run: node check-exe.mjs release/GolfClashOptimizer.exe
+      - name: Publish
+        if: steps.version.outputs.new == 'true'
+        run: |
+          node -p "JSON.parse(require('fs').readFileSync('../updates/latest.json','utf8')).notes.map((n) => '- ' + n).join('\n')" > notes.md
+          (cd release && sha256sum GolfClashOptimizer.exe > SHA256SUMS.txt)
+          gh release create "${{ steps.version.outputs.tag }}" release/GolfClashOptimizer.exe release/SHA256SUMS.txt --target "$GITHUB_SHA" --title "Golf Clash Optimizer ${{ steps.version.outputs.tag }}" --notes-file notes.md

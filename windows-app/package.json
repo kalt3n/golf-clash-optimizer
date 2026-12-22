@@ -1,0 +1,85 @@
+{
+  "name": "golf-clash-optimizer",
+  "version": "0.5.2",
+  "description": "Golf Clash club inventory, bag optimizer, model comparison and wind cards.",
+  "main": "electron/main.cjs",
+  "author": "kalt3n",
+  "license": "UNLICENSED",
+  "repository": "github:kalt3n/golf-clash-optimizer",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "build": {
+    "appId": "local.golfclash.optimizer",
+    "productName": "Golf Clash Optimizer",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json",
+      "!node_modules/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "GolfClashOptimizer-${version}-${arch}.${ext}",
+      "icon": "build/icon.ico",
+      "signExecutable": false
+    },
+    "portable": {
+      "artifactName": "GolfClashOptimizer.exe"
+    },
+    "electronLanguages": [
+      "en-US"
+    ]
+  },
+  "overrides": {
+    "@electron/asar": {
+      ".": "^4.3.4",
+      "glob": "^15.0.3",
+      "minimatch": "^11.0.12"
+    },
+    "@electron/universal": {
+      ".": "^3.0.6",
+      "minimatch": "^11.0.12"
+    },
+    "@electron/get": "^5.1.0",
+    "app-builder-lib": {
+      "minimatch": "^11.0.12",
+      "tar": "^8.1.7",
+      "semver": "^7.8.6"
+    },
+    "archiver-node": {
+      "minimatch": "^11.0.12"
+    },
+    "readdir-glob": {
+      "minimatch": "^11.0.12"
+    },
+    "plist": "^5.0.1"
+  },
+  "allowScripts": {
+    "tesseract.js": false
+  }
+}
