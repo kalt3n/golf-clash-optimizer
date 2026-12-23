@@ -1,13 +1,13 @@
 {
- "version": "0.6.0",
+ "version": "0.6.1",
  "minShell": "0.4.0",
- "file": "app-0.6.0.pack",
- "sha256": "101518545f7a9b3769a9d2b9cf01197553a712ca1d07f7133d8c2ff64ee58ad6",
- "size": 1157648,
- "built": "2026-12-23T00:56:26.106Z",
+ "file": "app-0.6.1.pack",
+ "sha256": "60365b8ed1c160f44397f7b8c7c4ea0cc19faadb2d1ca8f01586d98385c7c3e9",
+ "size": 1161079,
+ "built": "2026-12-23T02:13:57.055Z",
  "notes": [
-  "Bags, Tour bag: pick your tour and get a set that meets what its holes ask for. The published course list is from 2020, so change the courses there if yours differ.",
-  "New Guides section: how to play every hole of your tour with your bag, plus guides for power slicing and dunking.",
-  "New setting: include power slices in ROB's driver choice and in the tour guides. It is off to begin with."
+  "Tour 8 now has Yongsan Gardens and Nordic Fjords 2, with the par 3 shots that are published for them.",
+  "Choosing courses is easier: remove one with ×, or find and add one by name. Each course shows how much the guides know about it.",
+  "Six more newer courses can be added to any tour, each with a link to a guide for its par 3s."
  ]
 }
