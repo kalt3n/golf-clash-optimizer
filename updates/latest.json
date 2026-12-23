@@ -1,13 +1,14 @@
 {
- "version": "0.6.1",
+ "version": "0.7.0",
  "minShell": "0.4.0",
- "file": "app-0.6.1.pack",
- "sha256": "60365b8ed1c160f44397f7b8c7c4ea0cc19faadb2d1ca8f01586d98385c7c3e9",
- "size": 1161079,
- "built": "2026-12-23T02:13:57.055Z",
+ "file": "app-0.7.0.pack",
+ "sha256": "29dd23a3b231082057f41efbf7c09c77aefba4b7d089ede37f2a16506671ce6f",
+ "size": 1170344,
+ "built": "2026-12-23T02:50:12.671Z",
  "notes": [
-  "Tour 8 now has Yongsan Gardens and Nordic Fjords 2, with the par 3 shots that are published for them.",
-  "Choosing courses is easier: remove one with ×, or find and add one by name. Each course shows how much the guides know about it.",
-  "Six more newer courses can be added to any tour, each with a link to a guide for its par 3s."
+  "All 13 tours now have their current courses, tees and hole lists, checked in December 2026. Tours 8 to 13 have newer wind ranges too.",
+  "Thirteen courses are new to the app. The tour guide lists their holes with pars, videos and elevation pages.",
+  "Tour bags for Tours 10 to 13 show the clubs that the current par 3 shootout guides are written for.",
+  "Courses or tees you changed yourself are kept. To follow the app's list again, choose Reset to the app's list."
  ]
 }

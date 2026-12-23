@@ -10,7 +10,7 @@ Golf Clash Optimizer is made with these free, open-source packages. The packages
 | write-excel-file | 4.1 | MIT | Excel export (write-only) |
 | fflate | 0.8 | MIT | Opens zip files of screenshots |
 | @fontsource/lexend, @fontsource/source-sans-3 | 5.3 | SIL OFL 1.1 | Bundled fonts |
-| Golf Clash Notebook (data) | January 2020 | MIT | Tours, holes, minimum stats and written routes |
+| Golf Clash Notebook (data) | January 2020 | MIT | Holes, minimum stats and written routes |
 | Electron (runtime) | 45.7 | MIT (bundles Chromium: BSD-3-Clause and others) | Desktop window, printing, PDF |
 
 ## Golf Clash Notebook
