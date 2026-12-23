@@ -1,14 +1,14 @@
 {
- "version": "0.7.0",
+ "version": "0.7.1",
  "minShell": "0.4.0",
- "file": "app-0.7.0.pack",
- "sha256": "29dd23a3b231082057f41efbf7c09c77aefba4b7d089ede37f2a16506671ce6f",
- "size": 1170344,
- "built": "2026-12-23T02:50:12.671Z",
+ "file": "app-0.7.1.pack",
+ "sha256": "db96e517e551b6569e0d549c51ad2b815cc97e95cde801626e58b0cceb818e87",
+ "size": 1171900,
+ "built": "2026-12-23T20:33:25.348Z",
  "notes": [
-  "All 13 tours now have their current courses, tees and hole lists, checked in December 2026. Tours 8 to 13 have newer wind ranges too.",
-  "Thirteen courses are new to the app. The tour guide lists their holes with pars, videos and elevation pages.",
-  "Tour bags for Tours 10 to 13 show the clubs that the current par 3 shootout guides are written for.",
-  "Courses or tees you changed yourself are kept. To follow the app's list again, choose Reset to the app's list."
+  "Importing screenshots now works for iPhones and other phones too. Before, it only found the clubs on an iPad.",
+  "Maxed clubs are read as well, and so are clubs whose category title has scrolled off the screen.",
+  "Every number is read twice. If the two readings differ, the row starts unticked so you can check it.",
+  "After an import, the app lists the clubs that weren't in your screenshots."
  ]
 }
