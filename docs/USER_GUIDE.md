@@ -18,19 +18,21 @@ Each time it starts, the app looks for a newer version on GitHub while you use i
 - An `updates` folder next to the .exe, or up to three folders above it, works too.
 
 ## Everyday use
-The left side has seven sections. Pages of a section are tabs along the top, and the bag buttons at the top right set the bag you're working on for every bag page.
+The left side has eight sections. Pages of a section are tabs along the top, and the bag buttons at the top right set the bag you're working on for every bag page.
 - **Home**: your bag from tee to green. Yellow buttons equip a better club you own. *What to do next* lists switches, card-ready upgrades and the closest builds for all your bags.
 - **Clubs → My clubs**: level and cards *into that level* for each club: the first number on its card bar (Quarterback at level 8 showing 120/1000 → 120). Raising a level subtracts the cards used. Level 0 means locked. *Import screenshots* reads your collection screenshots (PNG or JPG) on your PC; nothing is uploaded. If iCloud.com downloads several photos as a zip, choose the zip itself: you don't have to unzip it. HEIC pictures can't be read. For those, choose **More Download Options → Most Compatible** on iCloud.com.
 - **Clubs → Compare clubs**: click equipped clubs or pick 2–6 from the list, set any level, and see stats, wind per ring, every model's score, and which club each model picks and why.
 - **Bags → Loadout**: equip clubs, choose the template and scoring model, apply the recommended loadout.
+- **Bags → Tour bag**: pick your tour and the app chooses clubs that meet the published minimum stats of its holes. The course list is from January 2020: choose **Change courses** if the game shows others. Your list is kept.
 - **Bags → Roadmap**: BCIS (green) is your best club now, Next BIS (amber) the closest meaningful upgrade, BIS (purple) the endgame best.
 - **Bags → Upgrades**: action labels per slot and which upgrades help the most bags per card.
 - **Bags → Try a bag**: test a template and model; nothing changes until you confirm **Apply**.
 - **Bags → Model picks**: the club each model recommends in every slot.
+- **Guides**: how to play every hole of your tour, chosen for the clubs in your bag, its template and the wind, plus guides to power slicing and dunking. Holes nobody has written about get a plan from their minimum stats, or say that nothing is published.
 - **Perks**: see below.
 - **Wind cards**: pick bags; preview, export PDF or print at actual size. Wind per ring = 3 − accuracy ÷ 50, times the ring number.
 - **Models**: compare models, set your own CUS sliders, and see what each template is for.
-- **Settings**: bags unlocked, perks, sand wedge rule, which models Compare models shows, theme, tutorial, updates, backups, imports and exports.
+- **Settings**: bags unlocked, perks, sand wedge rule, power slices, which models Compare models shows, theme, tutorial, updates, backups, imports and exports.
 
 ## Perks (WIP) (DOES NOT WORK)
 Golf Clash publishes how perks work but not their names or stat values, so the app starts with none. Add each perk you see in the game with the numbers on its card, including penalties. Then:
@@ -52,6 +54,9 @@ A short iron must have at least 40 backspin to dunk. Clubs below that show **DUN
 - **ROB**, the default: fitted to what ten independent sources say about which club is better. Driver distance counts most.
 - **TCB**: the 2019 community tier list blended with other community advice.
 - **CUS**: your own sliders.
+
+## Power slices
+Off by default (Settings, Tour bag or Guides → Power slicing). When on, ROB's driver choice also learns from an expert's logged power slices, and the tour guides offer routes that need the shot. In tests it made no measurable difference to which drivers ROB prefers.
 
 ## Sand wedge rule
 On by default (Settings): backspin doesn't count for sand wedges in any model, because their high pitch holds the green without it. ROB leaves it out either way.

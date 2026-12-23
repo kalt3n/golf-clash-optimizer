@@ -13,6 +13,8 @@ It updates itself from this page. Your clubs, bags and settings stay on your com
 
 ## What it does
 - Picks the best club you own for every slot of up to five bags, each with its own goal, such as Par 5 or Shootout
+- Builds a bag for the tour you play, and shows how to play each hole with it
+- Explains power slicing and dunking
 - Shows the closest worthwhile upgrade and how many cards it needs
 - Reads your clubs from screenshots, on your computer
 - Compares clubs side by side, finds the best set of perks, and prints wind cards

@@ -1,12 +1,13 @@
 {
- "version": "0.5.2",
+ "version": "0.6.0",
  "minShell": "0.4.0",
- "file": "app-0.5.2.pack",
- "sha256": "4b0b5531491ce8e2f4b740ebd67c26ed03431b2c62336796ec1931aa18675ce7",
- "size": 506981,
- "built": "2026-12-22T23:29:27.402Z",
+ "file": "app-0.6.0.pack",
+ "sha256": "101518545f7a9b3769a9d2b9cf01197553a712ca1d07f7133d8c2ff64ee58ad6",
+ "size": 1157648,
+ "built": "2026-12-23T00:56:26.106Z",
  "notes": [
-  "Simpler Models pages, without the technical details.",
-  "Custom weights start even, so you build CUS your own way. Sliders you have changed stay as they are."
+  "Bags, Tour bag: pick your tour and get a set that meets what its holes ask for. The published course list is from 2020, so change the courses there if yours differ.",
+  "New Guides section: how to play every hole of your tour with your bag, plus guides for power slicing and dunking.",
+  "New setting: include power slices in ROB's driver choice and in the tour guides. It is off to begin with."
  ]
 }
