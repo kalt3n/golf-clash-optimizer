@@ -1,14 +1,14 @@
 {
- "version": "0.7.1",
+ "version": "0.7.2",
  "minShell": "0.4.0",
- "file": "app-0.7.1.pack",
- "sha256": "db96e517e551b6569e0d549c51ad2b815cc97e95cde801626e58b0cceb818e87",
- "size": 1171900,
- "built": "2026-12-23T20:33:25.348Z",
+ "file": "app-0.7.2.pack",
+ "sha256": "5c7545f86705ac142dd743adcc8e0247116e69c0d3de84c664040a34c88914fd",
+ "size": 1180736,
+ "built": "2026-12-23T20:45:03.262Z",
  "notes": [
-  "Importing screenshots now works for iPhones and other phones too. Before, it only found the clubs on an iPad.",
-  "Maxed clubs are read as well, and so are clubs whose category title has scrolled off the screen.",
-  "Every number is read twice. If the two readings differ, the row starts unticked so you can check it.",
-  "After an import, the app lists the clubs that weren't in your screenshots."
+  "Importing screenshots now walks you through it: choose Apple or Android, see how to take the screenshots, and how to get them onto your computer. New copies start with it.",
+  "Checking the result is easier. Cards the app isn't sure about come up one at a time, with a picture of the card and the possible values as buttons.",
+  "After that you see all your clubs next to what the app read. Click a card to change it.",
+  "You can drop screenshots into the window, and add more of them before you save."
  ]
 }

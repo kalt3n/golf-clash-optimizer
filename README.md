@@ -7,7 +7,7 @@ A free Windows app that works out the best Golf Clash bag from the clubs you own
 1. Put the file in a folder of its own and open it. There is nothing to install.
 2. Windows may say “Windows protected your PC”, because the app isn't signed. Choose **More info → Run anyway**. No such button? See the [FAQ](#faq).
 3. Choose whether you want a desktop shortcut.
-4. Import screenshots of your clubs (a zip of them works too) or type in their levels, and take the short tutorial.
+4. Import screenshots of your clubs or type in their levels, and take the short tutorial. The app shows you how to take the screenshots on iPhone, iPad and Android.
 
 It updates itself from this page. Your clubs, bags and settings stay on your computer, in the `GolfClashOptimizer-data` folder next to the app.
 

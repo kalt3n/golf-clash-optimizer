@@ -1,6 +1,6 @@
 {
   "name": "golf-clash-optimizer",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Golf Clash club inventory, bag optimizer, model comparison and wind cards.",
   "main": "electron/main.cjs",
   "author": "kalt3n",
